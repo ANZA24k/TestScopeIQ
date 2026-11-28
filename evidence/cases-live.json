@@ -1,0 +1,84 @@
+{
+  "testscope-1": {
+    "attestation": "4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869",
+    "challenge": "Recheck that boolean and string rejection paths are genuinely exercised, rather than inferred from line coverage.",
+    "evidence": {
+      "bytes": 2440,
+      "raw": "{\"artifacts\":[{\"bytes\":157,\"content\":\"def accept_amount(amount):\\n    if type(amount) is not int or amount < 1 or amount > 100:\\n        raise ValueError('amount outside 1..100')\\n    return amount\\n\",\"id\":\"source\",\"kind\":\"SOURCE\",\"path\":\"examples/limits.py\",\"sha256\":\"7802847eced4e9ff979e1b5eb5162742211fca597ae8e88cd6e8f6188273b53e\"},{\"bytes\":371,\"content\":\"import pytest\\nfrom limits import accept_amount\\n\\n@pytest.mark.parametrize('amount', [1, 50, 100])\\ndef test_accepts_valid_amount(amount):\\n    assert accept_amount(amount) == amount\\n\\n@pytest.mark.parametrize('amount', [0, 101, -1, True, '5'])\\ndef test_rejects_invalid_amount(amount):\\n    with pytest.raises(ValueError, match='amount outside'):\\n        accept_amount(amount)\\n\",\"id\":\"test\",\"kind\":\"TEST\",\"path\":\"examples/test_limits.py\",\"sha256\":\"2b376dc6107309da03299ca41606e2c25c0e31fbfe23b44cf791930f01686e35\"},{\"bytes\":98,\"content\":\"........                                                                 [100%]\\n8 passed in 0.02s\\n\",\"id\":\"ci\",\"kind\":\"CI_LOG\",\"path\":\"evidence/fixture-ci.txt\",\"sha256\":\"ad42a2ab3afa6fc6ecbb7c0942cf2d35150abbe8069bddd5d9cf3e35e8f08d9f\"},{\"bytes\":644,\"content\":\"{\\\"executed_branches\\\": [[2, 3], [2, 4]], \\\"executed_lines\\\": [1, 2, 3, 4], \\\"file\\\": \\\"examples/limits.py\\\", \\\"format\\\": \\\"coverage.py-normalized-excerpt-v1\\\", \\\"raw_report_sha256\\\": \\\"57b28893fc9b60cd2024252a43450320c0c26ed5df38cf2f446254a499f88a35\\\", \\\"summary\\\": {\\\"covered_branches\\\": 2, \\\"covered_lines\\\": 4, \\\"excluded_lines\\\": 0, \\\"missing_branches\\\": 0, \\\"missing_lines\\\": 0, \\\"num_branches\\\": 2, \\\"num_partial_branches\\\": 0, \\\"num_statements\\\": 4, \\\"percent_branches_covered\\\": 100.0, \\\"percent_branches_covered_display\\\": \\\"100\\\", \\\"percent_covered\\\": 100.0, \\\"percent_covered_display\\\": \\\"100\\\", \\\"percent_statements_covered\\\": 100.0, \\\"percent_statements_covered_display\\\": \\\"100\\\"}}\",\"id\":\"coverage\",\"kind\":\"COVERAGE\",\"path\":\"evidence/fixture-coverage.json\",\"sha256\":\"e66b4ff079503592c41a6b08fbcb5cd34c75ae0f8c6df9f4b1569ede2ef4664e\"}],\"ci\":{\"command\":\"PYTHONPATH=examples coverage run --branch --source=limits -m pytest examples -q\",\"exit_code\":0,\"failed\":0,\"log_id\":\"ci\",\"passed\":8,\"run_id\":\"local-executable-fixture\",\"skipped\":0},\"commit\":\"76179644ab6fcfa75ebaef4c25ddbe83a3a007cb\",\"coverage\":{\"branches_hit\":2,\"branches_total\":2,\"lines_hit\":4,\"lines_total\":4,\"report_id\":\"coverage\"},\"mapping\":{\"amount\":[\"source\",\"test\"]},\"repository\":\"ANZA24k/TestScopeIQ\"}",
+      "sha256": "4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869"
+    },
+    "policy": {
+      "attestor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+      "commit": "76179644ab6fcfa75ebaef4c25ddbe83a3a007cb",
+      "min_branch_bps": 10000,
+      "min_line_bps": 10000,
+      "operator": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+      "repository": "ANZA24k/TestScopeIQ",
+      "requirements": [
+        {
+          "criterion": "Accept integer amounts 1 through 100 inclusive unchanged. Reject values below 1 or above 100, booleans and strings with ValueError.",
+          "id": "amount"
+        }
+      ],
+      "reviewer": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+      "separate_duties": false
+    },
+    "rounds": 1,
+    "receipts": [
+      {
+        "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+        "case_id": "testscope-1",
+        "chain_id": 61999,
+        "contract": "0x6bD7021a3F24e29bF3e8177219f9A5BCd62ecF31",
+        "data": {
+          "challenge_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "decision_hash": "73e48aadfbadb6573a6d045e11e89fa17798a1b7ec76c7b9054dafa8d6b0c542",
+          "evidence_sha256": "4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869",
+          "policy_hash": "56d152f7f91b657eafb88a71ce22270a191eab32c930406f4b88a1b7ac1c1170",
+          "result": {
+            "attested": true,
+            "failures": [],
+            "outcome": "VERIFIED",
+            "scope": "submitted_attested_snapshot_only"
+          },
+          "review": {
+            "amount": {
+              "quotes": [
+                {
+                  "artifact_id": "source",
+                  "quote": "def accept_amount(amount):\n    if type(amount) is not int or amount < 1 or amount > 100:\n        raise ValueError('amount outside 1..100')\n    return amount"
+                },
+                {
+                  "artifact_id": "test",
+                  "quote": "@pytest.mark.parametrize('amount', [1, 50, 100])\ndef test_accepts_valid_amount(amount):\n    assert accept_amount(amount) == amount\n\n@pytest.mark.parametrize('amount', [0, 101, -1, True, '5'])\ndef test_rejects_invalid_amount(amount):\n    with pytest.raises(ValueError, match='amount outside'):\n        accept_amount(amount)"
+                },
+                {
+                  "artifact_id": "ci",
+                  "quote": "8 passed in 0.02s"
+                },
+                {
+                  "artifact_id": "coverage",
+                  "quote": "{\"executed_branches\": [[2, 3], [2, 4]], \"executed_lines\": [1, 2, 3, 4], \"file\": \"examples/limits.py\""
+                }
+              ],
+              "reason": "Tests directly assert unchanged results at both inclusive boundaries and an interior value, and ValueError for below/above-range values, a boolean and a string, without mocks. Eight parameter cases match the CI pass count and reported successful exit. Coverage maps to the supplied source with consistent totals: 4/4 statements and 2/2 branches.",
+              "status": "MEANINGFUL"
+            }
+          },
+          "round": 1
+        },
+        "event_hash": "2e8c6c18a4e577e3559f723bbcd38f8dde67c81c03544b924005a8a5e0888b0f",
+        "kind": "ASSESS",
+        "previous_hash": "e969ca4841936ae5bf41c7a09191a0f9391b0b655b91a5b16c914f489a3fd696",
+        "sequence": 4,
+        "version": 1
+      }
+    ],
+    "effective": {
+      "case_id": "testscope-1",
+      "challenge_pending": true,
+      "outcome": "INCONCLUSIVE",
+      "round": 1
+    }
+  }
+}

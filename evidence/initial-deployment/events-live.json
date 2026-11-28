@@ -1,0 +1,62 @@
+[
+  {
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "case_id": "testscope-1",
+    "chain_id": 61999,
+    "contract": "0x8F256CF66E79Ccf9F332eD97E359E516924Ff433",
+    "data": {
+      "policy": {
+        "attestor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+        "commit": "76179644ab6fcfa75ebaef4c25ddbe83a3a007cb",
+        "min_branch_bps": 10000,
+        "min_line_bps": 10000,
+        "operator": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+        "repository": "ANZA24k/TestScopeIQ",
+        "requirements": [
+          {
+            "criterion": "Accept integer amounts 1 through 100 inclusive unchanged. Reject values below 1 or above 100, booleans and strings with ValueError.",
+            "id": "amount"
+          }
+        ],
+        "reviewer": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+        "separate_duties": false
+      },
+      "policy_hash": "56d152f7f91b657eafb88a71ce22270a191eab32c930406f4b88a1b7ac1c1170"
+    },
+    "event_hash": "fbdc3b3241a23bd28c365ffa8ef9bf4673610c8cd0dc82be9175fa8228f9a564",
+    "kind": "LOCK",
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sequence": 1,
+    "version": 1
+  },
+  {
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "case_id": "testscope-1",
+    "chain_id": 61999,
+    "contract": "0x8F256CF66E79Ccf9F332eD97E359E516924Ff433",
+    "data": {
+      "bytes": 2440,
+      "canonical_hash": "4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869",
+      "sha256": "4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869"
+    },
+    "event_hash": "0c5641554539aa9dbb02cbf4a7ac2eaef858d35e34b0cb9a2a11bee9710d3e87",
+    "kind": "EVIDENCE",
+    "previous_hash": "fbdc3b3241a23bd28c365ffa8ef9bf4673610c8cd0dc82be9175fa8228f9a564",
+    "sequence": 2,
+    "version": 1
+  },
+  {
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "case_id": "testscope-1",
+    "chain_id": 61999,
+    "contract": "0x8F256CF66E79Ccf9F332eD97E359E516924Ff433",
+    "data": {
+      "sha256": "4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869"
+    },
+    "event_hash": "f012a1407af562f172d9c28268bf23544e2be5611841c55f10d810953fb21228",
+    "kind": "ATTEST",
+    "previous_hash": "0c5641554539aa9dbb02cbf4a7ac2eaef858d35e34b0cb9a2a11bee9710d3e87",
+    "sequence": 3,
+    "version": 1
+  }
+]

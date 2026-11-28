@@ -1,0 +1,45 @@
+{
+  "address": "0x6bD7021a3F24e29bF3e8177219f9A5BCd62ecF31",
+  "network": "studionet",
+  "chain_id": 61999,
+  "account": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+  "case_ids": [
+    "testscope-1"
+  ],
+  "transactions": [
+    {
+      "action": "deploy",
+      "hash": "0xefe1dc692f901c6a439132f43083081e104a3024b2a1ce0ff81b07ac76c0e20e"
+    },
+    {
+      "action": "lock_requirements",
+      "hash": "0xb6ce68889dd5bf0b48038cfa2ba6688062a10cac215ecf42a11a71a5ed9a3b3a"
+    },
+    {
+      "action": "submit_evidence",
+      "hash": "0x47877ff219eea8483331ce84727fe4725cd2698a80627d78b59f6ff4e16ee040"
+    },
+    {
+      "action": "attest_evidence",
+      "hash": "0xd6ad69ffcb328cfd68dc2c6fb9d0e06f45e9a11a9f7f9e77f45dda7f0da9c312"
+    },
+    {
+      "action": "assess-1",
+      "hash": "0xdc40f9e99faaf11eba9d5700f0808ac45c99929341aea89e6668267e014cfb4f"
+    },
+    {
+      "action": "challenge",
+      "hash": "0xa7df23b6ffe673eebc748852d11ddf30a5223e753f3dc03ae3689bc0b91f431f"
+    },
+    {
+      "action": "assess-2-rejected",
+      "hash": "0x5e63b4120bdc3fbbe07da96439c61ea25b34e68a94dc9b3939e49c014e53adf9",
+      "expected_consensus": "MAJORITY_DISAGREE"
+    },
+    {
+      "action": "assess-2-retry",
+      "hash": "0xa039ed9678e8bdb8450d5dc4af3a3708ea48cdef3dcbfd25f4c442c0a798bf4b",
+      "expected_consensus": "MAJORITY_DISAGREE"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "export_format": "testscopeiq-rpc-projection-v1",
+  "omitted": "Repeated binary calldata, state, logs and consensus history; verifier checks original RPC response before export.",
+  "hash": "0x47877ff219eea8483331ce84727fe4725cd2698a80627d78b59f6ff4e16ee040",
+  "from_address": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+  "to_address": "0x6bD7021a3F24e29bF3e8177219f9A5BCd62ecF31",
+  "statusName": "FINALIZED",
+  "result_name": "MAJORITY_AGREE",
+  "txExecutionResultName": "FINISHED_WITH_RETURN",
+  "leader_only": false,
+  "execution_mode": "NORMAL",
+  "created_at": "2026-11-28T08:10:18.148817+00:00",
+  "fees": {
+    "deposit": "94353600002588",
+    "userValue": "0",
+    "distribution": {
+      "leaderTimeunitsAllocation": "100",
+      "validatorTimeunitsAllocation": "200",
+      "appealRounds": "0",
+      "executionBudgetPerRound": "94353600000000",
+      "totalMessageFees": "0",
+      "rotations": [
+        "0"
+      ],
+      "maxPriceGenPerTimeUnit": "2",
+      "storageFeeMaxGasPrice": "300000000",
+      "receiptFeeMaxGasPrice": "300000000"
+    },
+    "locked": {
+      "genPerTimeUnit": "1",
+      "storageUnitPrice": "250000000",
+      "receiptGasPrice": "250000000"
+    },
+    "consumed": {
+      "executionConsumed": "78628000000000",
+      "storageFeeUsed": "0",
+      "messageFeesConsumed": "0",
+      "messageFeesBudgetTotal": "0",
+      "leaderTimeunitsUsed": "1",
+      "validatorTimeunitsUsed": "5",
+      "perRound": [
+        {
+          "round": 0,
+          "consensusRound": "Accepted",
+          "leaderTimeunits": "1",
+          "validatorTimeunits": "5",
+          "maxValidatorTimeunits": "2"
+        }
+      ]
+    }
+  },
+  "consensus_data": {
+    "votes": {
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+      "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+    },
+    "leader_receipt": [
+      {
+        "mode": "leader",
+        "vote": null,
+        "execution_result": "SUCCESS",
+        "nondet_disagree": null,
+        "model": "policy:prd-gpt-6.1-sol",
+        "eq_outputs": {},
+        "result": "\"{\\\"actor\\\":\\\"0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e\\\",\\\"case_id\\\":\\\"testscope-1\\\",\\\"chain_id\\\":61999,\\\"contract\\\":\\\"0x6bD7021a3F24e29bF3e8177219f9A5BCd62ecF31\\\",\\\"data\\\":{\\\"bytes\\\":2440,\\\"canonical_hash\\\":\\\"4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869\\\",\\\"sha256\\\":\\\"4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869\\\"},\\\"event_hash\\\":\\\"da9da5d65f0fe77d7866ee1a1d168de9acafaf14a12edd8fd8728389da9e212d\\\",\\\"kind\\\":\\\"EVIDENCE\\\",\\\"previous_hash\\\":\\\"9b01ba5bfad44413a30c7b72f8347e45c5ef6afbb5dbd84902ee26ccc892dea1\\\",\\\"sequence\\\":2,\\\"version\\\":1}\""
+      },
+      {
+        "mode": "validator",
+        "vote": "agree",
+        "execution_result": "SUCCESS",
+        "nondet_disagree": null,
+        "model": "policy:prd-gpt-6.1-sol",
+        "result": "\"{\\\"actor\\\":\\\"0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e\\\",\\\"case_id\\\":\\\"testscope-1\\\",\\\"chain_id\\\":61999,\\\"contract\\\":\\\"0x6bD7021a3F24e29bF3e8177219f9A5BCd62ecF31\\\",\\\"data\\\":{\\\"bytes\\\":2440,\\\"canonical_hash\\\":\\\"4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869\\\",\\\"sha256\\\":\\\"4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869\\\"},\\\"event_hash\\\":\\\"da9da5d65f0fe77d7866ee1a1d168de9acafaf14a12edd8fd8728389da9e212d\\\",\\\"kind\\\":\\\"EVIDENCE\\\",\\\"previous_hash\\\":\\\"9b01ba5bfad44413a30c7b72f8347e45c5ef6afbb5dbd84902ee26ccc892dea1\\\",\\\"sequence\\\":2,\\\"version\\\":1}\""
+      }
+    ],
+    "validators": [
+      {
+        "mode": "validator",
+        "vote": "idle",
+        "execution_result": "ERROR",
+        "nondet_disagree": null
+      },
+      {
+        "mode": "validator",
+        "vote": "agree",
+        "execution_result": "SUCCESS",
+        "nondet_disagree": null,
+        "model": "policy:prd-claude-sonnet-5.5"
+      },
+      {
+        "mode": "validator",
+        "vote": "agree",
+        "execution_result": "SUCCESS",
+        "nondet_disagree": null,
+        "model": "policy:prd-qwen3.8-27b"
+      },
+      {
+        "mode": "validator",
+        "vote": "agree",
+        "execution_result": "SUCCESS",
+        "nondet_disagree": null,
+        "model": "google/gemini-3.5-flash-lite"
+      }
+    ]
+  }
+}

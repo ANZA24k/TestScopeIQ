@@ -1,0 +1,3 @@
+Type checking test_scope_iq.py...
+
+✓ No type errors found

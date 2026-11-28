@@ -1,0 +1,143 @@
+{
+  "hash": "0xe301ae504d3c45da8d0593015bfe459b66cbd01a85042844afc546a772394934",
+  "status": "FINALIZED",
+  "result": "MAJORITY_DISAGREE",
+  "execution": "FINISHED_WITH_RETURN",
+  "leader_only": false,
+  "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "disagree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "disagree",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "disagree"
+  },
+  "leader": [
+    {
+      "vote": null,
+      "execution_result": "SUCCESS",
+      "nondet_disagree": null,
+      "eq_outputs": {
+        "0": {
+          "raw": "AA4GYW1vdW50HgZxdW90ZXMFBnJlYXNvbswCU2VtYW50aWMgZXZpZGVuY2UgdW5hdmFpbGFibGUgb3IgaW52YWxpZC4Gc3RhdHVzPFVOS05PV04=",
+          "status": "return",
+          "payload": {
+            "raw": [
+              14,
+              6,
+              97,
+              109,
+              111,
+              117,
+              110,
+              116,
+              30,
+              6,
+              113,
+              117,
+              111,
+              116,
+              101,
+              115,
+              5,
+              6,
+              114,
+              101,
+              97,
+              115,
+              111,
+              110,
+              204,
+              2,
+              83,
+              101,
+              109,
+              97,
+              110,
+              116,
+              105,
+              99,
+              32,
+              101,
+              118,
+              105,
+              100,
+              101,
+              110,
+              99,
+              101,
+              32,
+              117,
+              110,
+              97,
+              118,
+              97,
+              105,
+              108,
+              97,
+              98,
+              108,
+              101,
+              32,
+              111,
+              114,
+              32,
+              105,
+              110,
+              118,
+              97,
+              108,
+              105,
+              100,
+              46,
+              6,
+              115,
+              116,
+              97,
+              116,
+              117,
+              115,
+              60,
+              85,
+              78,
+              75,
+              78,
+              79,
+              87,
+              78
+            ],
+            "readable": "{\"amount\":{\"quotes\":[]\"reason\":\"Semantic evidence unavailable or invalid.\"\"status\":\"UNKNOWN\"}}"
+          }
+        }
+      },
+      "result": "\"{\\\"actor\\\":\\\"0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e\\\",\\\"case_id\\\":\\\"testscope-1\\\",\\\"chain_id\\\":61999,\\\"contract\\\":\\\"0x8F256CF66E79Ccf9F332eD97E359E516924Ff433\\\",\\\"data\\\":{\\\"challenge_hash\\\":\\\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\\\",\\\"decision_hash\\\":\\\"273100468441f4f55e3a4ab55ca28dcc296e3c2edd02a3b2fba834a2cf388e02\\\",\\\"evidence_sha256\\\":\\\"4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869\\\",\\\"policy_hash\\\":\\\"56d152f7f91b657eafb88a71ce22270a191eab32c930406f4b88a1b7ac1c1170\\\",\\\"result\\\":{\\\"attested\\\":true,\\\"failures\\\":[],\\\"outcome\\\":\\\"INCONCLUSIVE\\\",\\\"scope\\\":\\\"submitted_attested_snapshot_only\\\"},\\\"review\\\":{\\\"amount\\\":{\\\"quotes\\\":[],\\\"reason\\\":\\\"Semantic evidence unavailable or invalid.\\\",\\\"status\\\":\\\"UNKNOWN\\\"}},\\\"round\\\":1},\\\"event_hash\\\":\\\"37fcfeb3d39b8d6b08e3636510f7091026187e6f89d30c941a83b5abd805867c\\\",\\\"kind\\\":\\\"ASSESS\\\",\\\"previous_hash\\\":\\\"f012a1407af562f172d9c28268bf23544e2be5611841c55f10d810953fb21228\\\",\\\"sequence\\\":4,\\\"version\\\":1}\""
+    },
+    {
+      "vote": "idle",
+      "execution_result": "ERROR",
+      "nondet_disagree": null,
+      "result": "contract_error"
+    }
+  ],
+  "validators": [
+    {
+      "vote": "disagree",
+      "execution_result": "SUCCESS",
+      "nondet_disagree": 0
+    },
+    {
+      "vote": "disagree",
+      "execution_result": "SUCCESS",
+      "nondet_disagree": 0
+    },
+    {
+      "vote": "disagree",
+      "execution_result": "SUCCESS",
+      "nondet_disagree": 0
+    },
+    {
+      "vote": "idle",
+      "execution_result": "ERROR",
+      "nondet_disagree": null
+    }
+  ]
+}

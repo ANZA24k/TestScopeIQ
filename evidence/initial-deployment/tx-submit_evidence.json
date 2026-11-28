@@ -1,0 +1,108 @@
+{
+  "export_format": "testscopeiq-rpc-projection-v1",
+  "omitted": "Repeated binary calldata, state, logs and consensus history; verifier checks original RPC response before export.",
+  "hash": "0x34fdc577f1a75999008aadbeec43286f317e402f066557d300848128e8ef8a40",
+  "from_address": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+  "to_address": "0x8F256CF66E79Ccf9F332eD97E359E516924Ff433",
+  "statusName": "FINALIZED",
+  "result_name": "MAJORITY_AGREE",
+  "txExecutionResultName": "FINISHED_WITH_RETURN",
+  "leader_only": false,
+  "execution_mode": "NORMAL",
+  "created_at": "2026-11-28T01:27:25.002188+00:00",
+  "fees": {
+    "deposit": "94353600002588",
+    "userValue": "0",
+    "distribution": {
+      "leaderTimeunitsAllocation": "100",
+      "validatorTimeunitsAllocation": "200",
+      "appealRounds": "0",
+      "executionBudgetPerRound": "94353600000000",
+      "totalMessageFees": "0",
+      "rotations": [
+        "0"
+      ],
+      "maxPriceGenPerTimeUnit": "2",
+      "storageFeeMaxGasPrice": "300000000",
+      "receiptFeeMaxGasPrice": "300000000"
+    },
+    "locked": {
+      "genPerTimeUnit": "1",
+      "storageUnitPrice": "250000000",
+      "receiptGasPrice": "250000000"
+    },
+    "consumed": {
+      "executionConsumed": "78628000000000",
+      "storageFeeUsed": "0",
+      "messageFeesConsumed": "0",
+      "messageFeesBudgetTotal": "0",
+      "leaderTimeunitsUsed": "1",
+      "validatorTimeunitsUsed": "3",
+      "perRound": [
+        {
+          "round": 0,
+          "consensusRound": "Accepted",
+          "leaderTimeunits": "1",
+          "validatorTimeunits": "3",
+          "maxValidatorTimeunits": "1"
+        }
+      ]
+    }
+  },
+  "consensus_data": {
+    "votes": {
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+    },
+    "leader_receipt": [
+      {
+        "mode": "leader",
+        "vote": null,
+        "execution_result": "SUCCESS",
+        "nondet_disagree": null,
+        "model": "policy:prd-gpt-6.1-sol",
+        "eq_outputs": {},
+        "result": "\"{\\\"actor\\\":\\\"0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e\\\",\\\"case_id\\\":\\\"testscope-1\\\",\\\"chain_id\\\":61999,\\\"contract\\\":\\\"0x8F256CF66E79Ccf9F332eD97E359E516924Ff433\\\",\\\"data\\\":{\\\"bytes\\\":2440,\\\"canonical_hash\\\":\\\"4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869\\\",\\\"sha256\\\":\\\"4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869\\\"},\\\"event_hash\\\":\\\"0c5641554539aa9dbb02cbf4a7ac2eaef858d35e34b0cb9a2a11bee9710d3e87\\\",\\\"kind\\\":\\\"EVIDENCE\\\",\\\"previous_hash\\\":\\\"fbdc3b3241a23bd28c365ffa8ef9bf4673610c8cd0dc82be9175fa8228f9a564\\\",\\\"sequence\\\":2,\\\"version\\\":1}\""
+      },
+      {
+        "mode": "validator",
+        "vote": "agree",
+        "execution_result": "SUCCESS",
+        "nondet_disagree": null,
+        "model": "policy:prd-gpt-6.1-sol",
+        "result": "\"{\\\"actor\\\":\\\"0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e\\\",\\\"case_id\\\":\\\"testscope-1\\\",\\\"chain_id\\\":61999,\\\"contract\\\":\\\"0x8F256CF66E79Ccf9F332eD97E359E516924Ff433\\\",\\\"data\\\":{\\\"bytes\\\":2440,\\\"canonical_hash\\\":\\\"4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869\\\",\\\"sha256\\\":\\\"4be6a83c090a2d6cd92133e82696dade7b507c29cea717b41e6f0edb3961b869\\\"},\\\"event_hash\\\":\\\"0c5641554539aa9dbb02cbf4a7ac2eaef858d35e34b0cb9a2a11bee9710d3e87\\\",\\\"kind\\\":\\\"EVIDENCE\\\",\\\"previous_hash\\\":\\\"fbdc3b3241a23bd28c365ffa8ef9bf4673610c8cd0dc82be9175fa8228f9a564\\\",\\\"sequence\\\":2,\\\"version\\\":1}\""
+      }
+    ],
+    "validators": [
+      {
+        "mode": "validator",
+        "vote": "idle",
+        "execution_result": "ERROR",
+        "nondet_disagree": null
+      },
+      {
+        "mode": "validator",
+        "vote": "agree",
+        "execution_result": "SUCCESS",
+        "nondet_disagree": null,
+        "model": "policy:prd-gpt-6.1-sol"
+      },
+      {
+        "mode": "validator",
+        "vote": "agree",
+        "execution_result": "SUCCESS",
+        "nondet_disagree": null,
+        "model": "openai/gpt-6.1-sol"
+      },
+      {
+        "mode": "validator",
+        "vote": "idle",
+        "execution_result": "ERROR",
+        "nondet_disagree": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> testscopeiq@1.0.0 verify:live
+> node scripts/verify_live.mjs
+
+{
+  "source_matches": true,
+  "source_sha256": "9b7dbcacc607c7032ae51907c20ab7e6b278237da65b985f47ab4873822cdf6c",
+  "status": {
+    "events": 3,
+    "head": "f012a1407af562f172d9c28268bf23544e2be5611841c55f10d810953fb21228",
+    "version": 1
+  },
+  "transactions": [
+    {
+      "action": "deploy",
+      "hash": "0x9a2eab5389cead435bfae35ad660ea17bb69566b36e9d87c8bb77fd85e23b1b2",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "leader_only": false,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "action": "lock_requirements",
+      "hash": "0xbd9cb193c61312bbb5d2d4cba37d0fcddbe583c9347f63682d93ad69e2727197",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "leader_only": false,
+      "votes": {
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "action": "submit_evidence",
+      "hash": "0x34fdc577f1a75999008aadbeec43286f317e402f066557d300848128e8ef8a40",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "leader_only": false,
+      "votes": {
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      }
+    },
+    {
+      "action": "attest_evidence",
+      "hash": "0x12d8d9c7b2a6d38556b390bbf9be8f5fb3e9c783567c329caa7b63ec6353fde3",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "leader_only": false,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      }
+    }
+  ],
+  "outcomes": {
+    "testscope-1": {
+      "case_id": "testscope-1",
+      "challenge_pending": false,
+      "outcome": "INCONCLUSIVE",
+      "round": 0
+    }
+  }
+}
+

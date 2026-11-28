@@ -1,0 +1,190 @@
+{
+  "export_format": "testscopeiq-rpc-projection-v1",
+  "omitted": "Binary calldata, repeated state and consensus history; snapshot projected from original RPC response.",
+  "hash": "0xe301ae504d3c45da8d0593015bfe459b66cbd01a85042844afc546a772394934",
+  "statusName": "FINALIZED",
+  "result_name": "MAJORITY_DISAGREE",
+  "txExecutionResultName": "FINISHED_WITH_RETURN",
+  "leader_only": false,
+  "consensus_data": {
+    "votes": {
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "disagree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "disagree",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "disagree"
+    },
+    "leader_receipt": [
+      {
+        "mode": "leader",
+        "vote": null,
+        "execution_result": "SUCCESS",
+        "nondet_disagree": null,
+        "execution_stats": {
+          "llm": {
+            "tokens": {
+              "node-0x19a02f95418A6c76091CDA37C4fc542CA82805c9/policy:prd-glm-5.3": {
+                "input": 1310,
+                "total": 5310,
+                "output": 4000
+              }
+            }
+          },
+          "call_counts": {
+            "STORAGE_READ": 78,
+            "CONSUME_TIME_FEE_GEN_WEI": 1,
+            "GET_REMAINING_TIME_FEE_GEN_WEI": 1
+          },
+          "host_first_method": "STORAGE_READ",
+          "host_loop_entered_s": 22775.94071776,
+          "host_loop_enter_wait_ms": 12,
+          "host_time_per_method_ms": {
+            "STORAGE_READ": 20,
+            "CONSUME_TIME_FEE_GEN_WEI": 0,
+            "GET_REMAINING_TIME_FEE_GEN_WEI": 0
+          },
+          "host_total_handling_time_ms": 20,
+          "manager_run_attempt_success": {
+            "attempt": 0,
+            "duration_ms": 1
+          },
+          "host_first_method_received_s": 22775.940908312,
+          "host_accept_to_first_method_ms": 0
+        }
+      },
+      {
+        "mode": "validator",
+        "vote": "idle",
+        "execution_result": "ERROR",
+        "nondet_disagree": null,
+        "execution_stats": null
+      }
+    ],
+    "validators": [
+      {
+        "mode": "validator",
+        "vote": "disagree",
+        "execution_result": "SUCCESS",
+        "nondet_disagree": 0,
+        "execution_stats": {
+          "llm": {
+            "tokens": {
+              "node-0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa/policy:prd-gemini-3.5-flash-lite": {
+                "input": 1519,
+                "total": 4790,
+                "output": 3271
+              }
+            }
+          },
+          "call_counts": {
+            "STORAGE_READ": 78,
+            "CONSUME_TIME_FEE_GEN_WEI": 1,
+            "NOTIFY_NONDET_DISAGREEMENT": 1,
+            "GET_REMAINING_TIME_FEE_GEN_WEI": 1
+          },
+          "host_first_method": "STORAGE_READ",
+          "host_loop_entered_s": 22798.651421157,
+          "host_loop_enter_wait_ms": 28,
+          "host_time_per_method_ms": {
+            "STORAGE_READ": 53,
+            "CONSUME_TIME_FEE_GEN_WEI": 0,
+            "NOTIFY_NONDET_DISAGREEMENT": 0,
+            "GET_REMAINING_TIME_FEE_GEN_WEI": 0
+          },
+          "host_total_handling_time_ms": 53,
+          "manager_run_attempt_success": {
+            "attempt": 0,
+            "duration_ms": 7
+          },
+          "host_first_method_received_s": 22798.651592178,
+          "host_accept_to_first_method_ms": 0
+        }
+      },
+      {
+        "mode": "validator",
+        "vote": "disagree",
+        "execution_result": "SUCCESS",
+        "nondet_disagree": 0,
+        "execution_stats": {
+          "llm": {
+            "tokens": {
+              "node-0x240d2d7c8DF220110c26cfFFC532479319Cca0dC/policy:prd-qwen3.8-27b": {
+                "input": 1474,
+                "total": 3631,
+                "output": 2157
+              }
+            }
+          },
+          "call_counts": {
+            "STORAGE_READ": 78,
+            "CONSUME_TIME_FEE_GEN_WEI": 1,
+            "NOTIFY_NONDET_DISAGREEMENT": 1,
+            "GET_REMAINING_TIME_FEE_GEN_WEI": 1
+          },
+          "host_first_method": "STORAGE_READ",
+          "host_loop_entered_s": 22798.655240716,
+          "host_loop_enter_wait_ms": 31,
+          "host_time_per_method_ms": {
+            "STORAGE_READ": 50,
+            "CONSUME_TIME_FEE_GEN_WEI": 0,
+            "NOTIFY_NONDET_DISAGREEMENT": 0,
+            "GET_REMAINING_TIME_FEE_GEN_WEI": 0
+          },
+          "host_total_handling_time_ms": 50,
+          "manager_run_attempt_success": {
+            "attempt": 0,
+            "duration_ms": 6
+          },
+          "host_first_method_received_s": 22798.655696369,
+          "host_accept_to_first_method_ms": 0
+        }
+      },
+      {
+        "mode": "validator",
+        "vote": "disagree",
+        "execution_result": "SUCCESS",
+        "nondet_disagree": 0,
+        "execution_stats": {
+          "llm": {
+            "tokens": {
+              "node-0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F/policy:prd-deepseek-v4.1-flash-1017": {
+                "input": 2591,
+                "total": 6951,
+                "output": 4360
+              }
+            }
+          },
+          "call_counts": {
+            "STORAGE_READ": 78,
+            "CONSUME_TIME_FEE_GEN_WEI": 2,
+            "NOTIFY_NONDET_DISAGREEMENT": 1,
+            "GET_REMAINING_TIME_FEE_GEN_WEI": 2
+          },
+          "host_first_method": "STORAGE_READ",
+          "host_loop_entered_s": 22798.648841757,
+          "host_loop_enter_wait_ms": 25,
+          "host_time_per_method_ms": {
+            "STORAGE_READ": 54,
+            "CONSUME_TIME_FEE_GEN_WEI": 0,
+            "NOTIFY_NONDET_DISAGREEMENT": 0,
+            "GET_REMAINING_TIME_FEE_GEN_WEI": 0
+          },
+          "host_total_handling_time_ms": 54,
+          "manager_run_attempt_success": {
+            "attempt": 0,
+            "duration_ms": 8
+          },
+          "host_first_method_received_s": 22798.649064839,
+          "host_accept_to_first_method_ms": 0
+        }
+      },
+      {
+        "mode": "validator",
+        "vote": "idle",
+        "execution_result": "ERROR",
+        "nondet_disagree": null,
+        "execution_stats": null
+      }
+    ]
+  }
+}

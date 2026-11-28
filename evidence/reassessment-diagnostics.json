@@ -1,0 +1,30 @@
+[
+  {
+    "mode": "leader",
+    "stdout": "TESTSCOPEIQ_INVALID_REVIEW UserError(message='ungrounded quote') {\"amount\":{\"quotes\":[{\"artifact_id\":\"source\",\"quote\":\"if type(amount) is not int or amount < 1 or amount > 100:\\n        raise ValueError('amount outside 1..100')\"},{\"artifact_id\":\"test\",\"quote\":\"@pytest.mark.parametrize('amount', [0, 101, -1, True, '5'])\\ndef test_rejects_invalid_amount(amount):\\n    with pytest.raises(ValueError, match='amount outside'):\"},{\"artifact_id\":\"ci\",\"quote\":\"8 passed in 0.02s\"},{\"artifact_id\":\"coverage\",\"quote\":\"\\\"executed_branches\\\": [[2, 3], [2, 4]], \\\"covered_branches\\\": 2, \\\"missing_branches\\\": 0\"}],\"reason\":\"Tests explicitly exercise boolean and string rejection paths with assertions for ValueError. CI log confirms 8 passing tests, and coverage report shows 100% branch/line coverage, corroborating execution of all paths.\",\"status\":\"MEANINGFUL\"}}\n",
+    "stderr": "",
+    "stats": {
+      "tokens": {
+        "node-0xe358f855C96d8E7243836cf986eb037175B9467e/policy:prd-mistral-large-2512": {
+          "input": 1581,
+          "total": 1861,
+          "output": 280
+        }
+      }
+    }
+  },
+  {
+    "mode": "validator",
+    "stdout": "TESTSCOPEIQ_INVALID_REVIEW UserError(message='ungrounded quote') {\"amount\":{\"quotes\":[{\"artifact_id\":\"source\",\"quote\":\"if type(amount) is not int or amount < 1 or amount > 100:\\n        raise ValueError('amount outside 1..100')\"},{\"artifact_id\":\"test\",\"quote\":\"@pytest.mark.parametrize('amount', [0, 101, -1, True, '5'])\\ndef test_rejects_invalid_amount(amount):\\n    with pytest.raises(ValueError, match='amount outside'):\"},{\"artifact_id\":\"ci\",\"quote\":\"8 passed in 0.02s\"},{\"artifact_id\":\"coverage\",\"quote\":\"\\\"executed_branches\\\": [[2, 3], [2, 4]], \\\"covered_branches\\\": 2, \\\"missing_branches\\\": 0\"}],\"reason\":\"Test explicitly exercises boolean and string rejection paths with assertions for ValueError. CI log confirms 8 passing tests, and coverage report shows 100% branch/line coverage, corroborating execution of all paths.\",\"status\":\"MEANINGFUL\"}}\n",
+    "stderr": "",
+    "stats": {
+      "tokens": {
+        "node-0xe358f855C96d8E7243836cf986eb037175B9467e/policy:prd-mistral-large-2512": {
+          "input": 2974,
+          "total": 3264,
+          "output": 290
+        }
+      }
+    }
+  }
+]
